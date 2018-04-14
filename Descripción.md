@@ -3,11 +3,13 @@
 ### Juan Pereira 11-10750
 ### Servidor de Seguridad parar Museos 
 
-       El arte representa uno de los patrimonios culturales con más valor en la humanidad. Por lo tanto, se presenta este proyecto que se desea utilizar para proteger el gran patrimonio que es el arte.  El sistema de seguridad que se propone en el presente anteproyecto también se ha planteado para funcionar acorde a los requerimientos del laboratorio de proyectos II.
-	A lo largo de este anteproyecto, se describirán los objetivos, una breve descripción y una lista de materiales que serán utilizados para llevar a cabo este proyecto. Adicionalmente, se incluye un diagrama de actividades que se deberán cumplir para la elaboración de este proyecto. 
+El arte representa uno de los patrimonios culturales con más valor en la humanidad. Por lo tanto, se presenta este proyecto que se desea utilizar para proteger el gran patrimonio que es el arte.  El sistema de seguridad que se propone en el presente anteproyecto también se ha planteado para funcionar acorde a los requerimientos del laboratorio de proyectos II.
+
+A lo largo de este anteproyecto, se describirán los objetivos, una breve descripción y una lista de materiales que serán utilizados para llevar a cabo este proyecto. Adicionalmente, se incluye un diagrama de actividades que se deberán cumplir para la elaboración de este proyecto. 
 
 ### Justificación 
-	Es indudable que el arte tiene un valor que no puede cuantificarse de forma económica, sin embargo, aun así, han existido obras de artes que se han llegado a valorar sobre más de los 70 millones de dólares. Por lo tanto, es de bastante importancia para los museos del mundo establecer de un sistema de seguridad que pueda proteger sus obras tanto del hurto como del deterioro. 
+
+Es indudable que el arte tiene un valor que no puede cuantificarse de forma económica, sin embargo, aun así, han existido obras de artes que se han llegado a valorar sobre más de los 70 millones de dólares. Por lo tanto, es de bastante importancia para los museos del mundo establecer de un sistema de seguridad que pueda proteger sus obras tanto del hurto como del deterioro. 
  	Una de las fuentes de deterioro de los cuadros es la intensa de los flases de las cámaras fotográficas, por lo tanto, se implementará una fotorresistencia para detectar cuando existan picos sobre la iluminación de la obra. Para proteger a la obra sobre el hurto, se plantea detectar la cercanía que se tiene con personas usando un sensor de ultrasonido y un acelerómetro para medir si existen movimientos en el cuadro. 
 
 ### Objetivo General
