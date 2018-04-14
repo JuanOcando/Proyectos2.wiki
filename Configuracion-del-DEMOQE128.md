@@ -79,6 +79,20 @@ Para la comunicacion en puerto serial es necesario configurar primero, el compon
 
 ## Protocolo de comunicacion puerto serial
 
+ Se realizó la implementación de 3 canales de adquisición. Se forman 3 canales mixtos cada uno de los cuales esta dividido en 2 mitades de 8 bits cada uno y una etiqueta al inicio de los 3 canales de la siguiente manera:
+ 
+ 0xFN 0DDAAAAA 0AAAAAAA
+
+N: Nro. Canales Mixtos
+
+Dx: Sensor Digital
+
+Ax: Sensor Analógico
+
+En nuestro caso, al usarse 3 canales de adquisición nuestro protocolo queda de la siguiente forma: 
+
+
+
 ## Referencia
 
 * http://wikitronica.labc.usb.ve/index.php/Configuraci%C3%B3n_de_pines-DEMOQsE128 
