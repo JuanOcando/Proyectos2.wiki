@@ -1,6 +1,6 @@
 Para la configuracion del DEMOQE128 se utilizó Processor Expert, el cual es un sistema de desarrollo para crear, configurar, optimizar, migrar los codigos fuentes de los componentes que funcionan con los microprocesadores o tarjetas de desarrollo  freeScale. Esta herramienta está disponible en el IDE de CodeWarrior.
 
-## 
+## Componentes del Processor Expert
 
 ### AD1 Convertidor ADC
 
@@ -29,9 +29,35 @@ En este componente se configuro las caracteristicas de la comunicacion puerto se
 * Baud Rate: 115200 baudios
 
 
-### 
+### PWM1: Pulse Wave Modulator
 
-### 
+Para activar el ultrasonido es necesario utilizar enviar un breve pulso a modo de trigger. Esto se puede configurar desde el DEMOQE usando el componente PWM.
+
+* PWM or PPG device: TPM32
+* Output pin: PTC2
+* Interrupt service/event: Habilitado
+* Periodo: 1 seg
+* Starting pulse width: 1ms 
+
+### Cap1: Capture
+
+Este componente es utilizado para medir el tiempo del output del ultrasonido. Su configuración es la siguiente:
+
+* Capture Device: TPM21
+* Capture input pin: PTB4
+* Edge: Both Edges
+* Interrupt service/event: Habilitado
+* maximun time of event: 250 ms
+
+Una vez dentro de la interrupcion, cuando se recibe un flanco de subida se reinicia el contador y cuando se recibe un flanco de bajada se toma el valor recibido en el contador. 
+
+### TI1: TimerInt
+
+* Periodic interrupt source: RTCmod
+* Interrupt service/event: Habilitado
+* Interrupt period: 4ms
+
+Dentro de la interrupción, se cambia el estado de la maquina de ESPERAR a ENVIAR.
 
 
 ## Referencia
