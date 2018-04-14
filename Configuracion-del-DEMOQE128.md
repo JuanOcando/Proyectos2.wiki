@@ -91,6 +91,19 @@ Ax: Sensor Analógico
 
 En nuestro caso, al usarse 3 canales de adquisición nuestro protocolo queda de la siguiente forma: 
 
+11110011 0D10AAAAA 0AAAAAAA 000BBBBB 0BBBBBBB 0CCCCCCC 0CCCCCCC
+
+11110011: Header para 3 canales
+
+D1: Pulsador del DEMOQE
+
+A: Medida del acelerómetro
+
+B: Medida de la fotoresistencia
+
+C: Medida del sensor de ultrasonido
+
+Observamos que en el tercer canal son aprovechados  los dos primeros bits que según el protocolo están destinados para canales digitales por el ultrasonido, para extender su rango a 14 bits, puesto que en nuestro caso al no tener mas sensores digitales, serían bits desperdiciados. 
 
 
 ## Referencia
