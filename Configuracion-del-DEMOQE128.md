@@ -77,6 +77,7 @@ Para la comunicacion en puerto serial es necesario configurar primero, el compon
 
 ![](https://github.com/JuanOcando/Proyectos2/blob/master/imagenes/Maquina%20de%20estado%20DEMO.png)
 
+## Protocolo de comunicacion puerto serial
 
 ## Referencia
 
