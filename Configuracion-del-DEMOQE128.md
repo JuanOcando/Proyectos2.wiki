@@ -2,6 +2,15 @@ Para la configuracion del DEMOQE128 se utilizó Processor Expert, el cual es un 
 
 ## Componentes del Processor Expert
 
+### Configuracion del CPU
+
+El ProccesorExpert permite realizar configuraciones basicas sobre el CPU 
+
+* CPU type: MC9S08QE128CLK
+* Clock Settings: Interrupts Enabled
+* High speed clock: Internal Clock 32.768 kHz
+* Internal bus clock: 16.777216 MHz
+
 ### AD1 Convertidor ADC
 
 Los convertidores ADC fueron utilizados en el proyecto para obtener los valores de las señales analogicas en forma binaria, la configuración utlizada fue la siguiente: 
