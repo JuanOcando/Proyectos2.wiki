@@ -23,9 +23,9 @@ Es indudable que el arte tiene un valor que no puede cuantificarse de forma econ
 •	Desarrollar la interfaz gráfica de usuario para el sistema de seguridad. 
 
 ### Descripción del proyecto
-Se plantea un sistema de seguridad que cubre 3 tipos de incidencias: la cercanía, el movimiento de la obra de arte, y el uso indebido de un flash. Este sistema recibe dichas perturbaciones por medio  de los sensores mencionados anteriormente. Estos son captados y transmitidos a través del micro controlador, utilizando un protocolo de comunicaciones común a todos los demás proyectos de la materia y trimestre en curso,  lo cual permite la interacción simultánea de dichos proyectos.
+Se plantea un sistema de seguridad que cubre 3 tipos de incidencias: la cercanía, el movimiento de la obra de arte, y el uso indebido de un flash. Este sistema recibe dichas perturbaciones por medio  de los sensores mencionados anteriormente. Estas señales son captadas y transmitidas a través del micro controlador, utilizando un protocolo de comunicaciones común a todos los demás proyectos de la materia y trimestre en curso,  lo cual permite la interacción simultánea de dichos proyectos.
 
-Posteriormente esta información es procesada y mostrada en una interfaz gráfica elaborada en Processing, en la cual podremos observar la ocurrencia de un evento en tiempo real. Finalmente la data es almacenada en una base datos, reflejándose en esta la fecha y hora y la característica del evento. En la interfaz gráfica se muestran los últimos 10  ocurridos. 
+Posteriormente esta información es procesada y mostrada en una interfaz gráfica elaborada en Processing, en la cual podremos observar la ocurrencia de un evento en tiempo real. Finalmente la data es almacenada en una base datos, reflejándose en esta la fecha y hora y la característica del evento. En la interfaz gráfica se muestran los últimos 10 sucesos ocurridos. 
 
 
 
