@@ -73,8 +73,9 @@ Dentro de la interrupción, se cambia el estado de la maquina de ESPERAR a ENVIA
 
 ## Comunicacion via puerto serial del DEMOQE128
 
-Para la comunicacion en puerto serial es necesario configurar primero, el componente Asynchronous serial del mismo modo en que se hizo con  
+Para la comunicacion en puerto serial es necesario configurar primero, el componente Asynchronous serial del mismo modo en que se hizo como se describe. La logica funciona con una maquina de 3 estados: ESPERAR, donde no hay ejecucion; MEDIR, donde se actualizan los resultados del ADC y del CAPTURE y, finalmente, ENVIAR, para enviar los resultados hallados en MEDIR por puerto el serial.
 
+![](https://github.com/JuanOcando/Proyectos2/blob/master/imagenes/Maquina%20de%20estado%20DEMO.png)
 
 
 ## Referencia
