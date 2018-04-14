@@ -60,6 +60,8 @@ Este componente es utilizado para medir el tiempo del output del ultrasonido. Su
 
 Una vez dentro de la interrupcion, cuando se recibe un flanco de subida se reinicia el contador y cuando se recibe un flanco de bajada se toma el valor recibido en el contador. 
 
+
+
 ### TI1: TimerInt
 
 * Periodic interrupt source: RTCmod
