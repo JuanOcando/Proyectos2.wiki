@@ -69,6 +69,11 @@ Una vez dentro de la interrupcion, cuando se recibe un flanco de subida se reini
 Dentro de la interrupción, se cambia el estado de la maquina de ESPERAR a ENVIAR.
 
 
+
+## 
+
+
+
 ## Referencia
 
 * http://wikitronica.labc.usb.ve/index.php/Configuraci%C3%B3n_de_pines-DEMOQsE128 
