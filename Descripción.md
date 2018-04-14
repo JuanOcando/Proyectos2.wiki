@@ -32,7 +32,7 @@ Posteriormente esta información es procesada y mostrada en una interfaz gráfic
 ### Lista de materiales
 
 
-
+![](https://github.com/JuanOcando/Proyectos2/blob/master/IMG-20171224-WA0006.jpg)
 
 
 
