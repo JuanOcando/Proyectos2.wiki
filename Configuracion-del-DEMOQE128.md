@@ -26,6 +26,7 @@ En este componente se configuro las caracteristicas de la comunicacion puerto se
 * Parity: none
 * Width: 8bits
 * Stop bit: 1
+* Baud Rate: 115200 baudios
 
 
 ### 
