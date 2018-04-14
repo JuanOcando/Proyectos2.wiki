@@ -60,6 +60,7 @@ Este componente es utilizado para medir el tiempo del output del ultrasonido. Su
 
 Una vez dentro de la interrupcion, cuando se recibe un flanco de subida se reinicia el contador y cuando se recibe un flanco de bajada se toma el valor recibido en el contador. 
 
+![](https://github.com/JuanOcando/Proyectos2/blob/master/Maquina%20de%20Estados%20cap.png)
 
 
 ### TI1: TimerInt
@@ -70,9 +71,9 @@ Una vez dentro de la interrupcion, cuando se recibe un flanco de subida se reini
 
 Dentro de la interrupción, se cambia el estado de la maquina de ESPERAR a ENVIAR.
 
+## Comunicacion via puerto serial del DEMOQE128
 
-
-## 
+Para la comunicacion en puerto serial es necesario configurar primero, el componente Asynchronous serial del mismo modo en que se hizo con  
 
 
 
