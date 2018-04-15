@@ -10,6 +10,11 @@ Como se puede observar es necesario captar el tiempo de duración del pulso envi
 ## Acelerómetro
 [Ver Datasheet](https://github.com/JuanOcando/Proyectos2/blob/master/Datasheet%20sensores/AN1925.pdf)
 
+Para este acelerometro se logro determinar que el voltaje de esta varia de acuerdo al angulo.
+
+V(teta) = ( 2.1 V - 0.7cos(teta) ).
+
+Donde teta es el angulo del vector normal al acelerometro con respecto al suelo. 
 
 ## Fotorresistencia
 
